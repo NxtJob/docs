@@ -8,6 +8,13 @@
     "dark": "#0D5CDF"
   },
   "favicon": "/favicon.png",
+  "seo": {
+    "indexing": "navigable",
+    "metatags": {
+      "robots": "noindex, nofollow, noarchive, nosnippet",
+      "googlebot": "noindex, nofollow"
+    }
+  },
   "navigation": {
     "tabs": [
       {
